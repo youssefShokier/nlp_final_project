@@ -1,0 +1,14 @@
+__pycache__/
+.ipynb_checkpoints/
+*.py[cod]
+.env
+.DS_Store
+# Large downloaded data and model artifacts
+reteco_data/
+outputs/**
+!outputs/dev_runs/.gitkeep
+*.faiss
+*.npy
+*.safetensors
+*.pt
+*.bin

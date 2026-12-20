@@ -1,0 +1,5 @@
+experiment,changed_component,macro_ndcg_at_10,delta_vs_full_system,notes
+Full system,none,,,
+No dense retrieval,remove dense candidate list,,,
+No temporal reranking,temporal weight = 0,,,
+RRF parameter variant,change RRF constant,,,

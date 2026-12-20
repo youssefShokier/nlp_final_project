@@ -1,0 +1,14 @@
+huggingface_hub>=0.26
+sentence-transformers>=5.0
+transformers>=4.45
+accelerate>=1.0
+bm25s>=0.2
+PyStemmer>=2.2
+faiss-cpu>=1.8
+pandas>=2.0
+numpy>=1.26
+matplotlib>=3.8
+tqdm>=4.66
+scikit-learn>=1.4
+pytrec-eval-terrier>=0.5
+ipython>=8.0

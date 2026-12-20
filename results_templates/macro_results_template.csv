@@ -1,0 +1,6 @@
+system,macro_ndcg_at_10,temporal_precision_at_10,temporal_relevance_at_10,temporal_coverage_at_10,ndcg_full_coverage_at_10
+BM25s,,,,,
+Dense fine-tuned,,,,,
+Hybrid RRF,,,,,
+Hybrid RRF + temporal,,,,,
+Official Lucene/Pyserini BM25,,,,,
